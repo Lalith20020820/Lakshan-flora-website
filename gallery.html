@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our gallery of beautiful floral arrangements and events">
+    <title>Gallery - Lakshan Flora</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Lakshan Flora Logo">
+                    <h1>Lakshan Flora</h1>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="review.html">Customer Review</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="header-overlay"></div>
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Explore Our Beautiful Floral Creations</p>
+        </div>
+    </section>
+
+    <section class="gallery-filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="weddings">Weddings</button>
+                <button class="filter-btn" data-filter="bouquets">Bouquets</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="corporate">Corporate</button>
+                <button class="filter-btn" data-filter="arrangements">Arrangements</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item" data-category="weddings">
+                    <img src="images/gallery/wedding1.jpg" alt="Wedding Bouquet">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Bridal Bouquet</h3>
+                        <p>Wedding Arrangement</p>
+                        <button class="view-btn" onclick="openLightbox(0)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="weddings">
+                    <img src="images/gallery/wedding2.jpg" alt="Wedding Decoration">
+                    <div class="gallery-overlay">
+                        <h3>Church Aisle Decoration</h3>
+                        <p>Wedding Arrangement</p>
+                        <button class="view-btn" onclick="openLightbox(1)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="weddings">
+                    <img src="images/gallery/wedding3.jpg" alt="Reception Centerpiece">
+                    <div class="gallery-overlay">
+                        <h3>Reception Centerpieces</h3>
+                        <p>Wedding Arrangement</p>
+                        <button class="view-btn" onclick="openLightbox(2)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bouquets">
+                    <img src="images/gallery/bouquet1.jpg" alt="Rose Bouquet">
+                    <div class="gallery-overlay">
+                        <h3>Red Rose Bouquet</h3>
+                        <p>Premium Roses</p>
+                        <button class="view-btn" onclick="openLightbox(3)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bouquets">
+                    <img src="images/gallery/bouquet2.jpg" alt="Mixed Bouquet">
+                    <div class="gallery-overlay">
+                        <h3>Colorful Mixed Bouquet</h3>
+                        <p>Seasonal Flowers</p>
+                        <button class="view-btn" onclick="openLightbox(4)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bouquets">
+                    <img src="images/gallery/bouquet3.jpg" alt="Elegant Bouquet">
+                    <div class="gallery-overlay">
+                        <h3>Elegant White Bouquet</h3>
+                        <p>Classic Arrangement</p>
+                        <button class="view-btn" onclick="openLightbox(5)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="images/gallery/event1.jpg" alt="Birthday Party">
+                    <div class="gallery-overlay">
+                        <h3>Birthday Celebration</h3>
+                        <p>Party Decoration</p>
+                        <button class="view-btn" onclick="openLightbox(6)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="images/gallery/event2.jpg" alt="Anniversary">
+                    <div class="gallery-overlay">
+                        <h3>Anniversary Special</h3>
+                        <p>Romantic Setup</p>
+                        <button class="view-btn" onclick="openLightbox(7)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="images/gallery/event3.jpg" alt="Graduation">
+                    <div class="gallery-overlay">
+                        <h3>Graduation Bouquet</h3>
+                        <p>Celebration Flowers</p>
+                        <button class="view-btn" onclick="openLightbox(8)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="corporate">
+                    <img src="images/gallery/corporate1.jpg" alt="Corporate Event">
+                    <div class="gallery-overlay">
+                        <h3>Corporate Gala</h3>
+                        <p>Event Decoration</p>
+                        <button class="view-btn" onclick="openLightbox(9)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="corporate">
+                    <img src="images/gallery/corporate2.jpg" alt="Office Arrangement">
+                    <div class="gallery-overlay">
+                        <h3>Office Lobby Display</h3>
+                        <p>Corporate Arrangement</p>
+                        <button class="view-btn" onclick="openLightbox(10)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="corporate">
+                    <img src="images/gallery/corporate3.jpg" alt="Conference">
+                    <div class="gallery-overlay">
+                        <h3>Conference Stage</h3>
+                        <p>Corporate Event</p>
+                        <button class="view-btn" onclick="openLightbox(11)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="arrangements">
+                    <img src="images/gallery/arrangement1.jpg" alt="Vase Arrangement">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Vase Display</h3>
+                        <p>Custom Arrangement</p>
+                        <button class="view-btn" onclick="openLightbox(12)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="arrangements">
+                    <img src="images/gallery/arrangement2.jpg" alt="Basket Arrangement">
+                    <div class="gallery-overlay">
+                        <h3>Garden Basket</h3>
+                        <p>Rustic Style</p>
+                        <button class="view-btn" onclick="openLightbox(13)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="arrangements">
+                    <img src="images/gallery/arrangement3.jpg" alt="Orchid Display">
+                    <div class="gallery-overlay">
+                        <h3>Premium Orchid Display</h3>
+                        <p>Luxury Arrangement</p>
+                        <button class="view-btn" onclick="openLightbox(14)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+        <button class="lightbox-prev" onclick="changeLightbox(-1)">&#10094;</button>
+        <button class="lightbox-next" onclick="changeLightbox(1)">&#10095;</button>
+    </div>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Love What You See?</h2>
+            <p>Let us create a beautiful arrangement for your special occasion</p>
+            <a href="contact.html" class="btn btn-light">Place Your Order</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lakshan Flora</h3>
+                    <p>Creating beautiful moments with exquisite floral arrangements since 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@lakshanflora.lk</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Colombo, Sri Lanka</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Lakshan Flora. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
